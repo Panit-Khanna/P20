@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body bgcolor="gree">
+    <h1 id="Cal"></h1>
+    <p id="cal"></p>
+    <p id="answer"></p>
+    <br>
+    <button onclick="addition(0)">Click to reaveale answer</button>
+    <script>
+        document.getElementById("Cal").innerHTML = "Welcome to the calculator app."
+        document.getElementById("cal").innerHTML = "Powered by Javascript and HTML."
+        var x = 0; // statement 1
+        var y = 0; // statement 2
+        var z = x + y; //statement 3
+        document.getElementById("answer").innerHTML = z
+
+        function addition(x, y) {
+                if (y === undefined) {
+                    y = 0;
+                }
+                document.write(x * y)
+
+            }
+    </script>
+    <!--Please input numbers after the equals sign that is after the X and Y and to make it add or subtract put it after the x that is after Z's equals sign.-->
+
+    <!--An astrid after x in document.write is multiply and divide is this slash /. the first number should go after addition's brackets the one that is in front of the onclick's equal sign and the second should be in front of line 26's y.-->
+</body>
+
+</html>
